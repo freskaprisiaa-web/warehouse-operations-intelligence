@@ -1,0 +1,5 @@
+product,system_stock,actual_stock,difference,flag
+A,1458,1558,100,Mismatch
+B,4008,4108,100,Mismatch
+C,4821,4721,-100,Mismatch
+D,3137,3237,100,Mismatch
